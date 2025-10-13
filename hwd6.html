@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webpage</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <body>
+    <div id="travelCarousel" class="carousel slide" data-ride="carousel">
+        <ul class="carousel-indicators">
+            <li data-target="#travel" data-slide-to="0" class="active"></li>
+            <li data-target="#travel" data-slide-to="1"></li>
+            <li data-target="#travel" data-slide-to="2"></li>
+        </ul>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://www.shutterstock.com/image-photo/beautiful-aerial-view-downtown-vancouver-600nw-2244151975.jpg"alt="canada" class="w-100">
+                <div class="carousel-caption bg-opacity-50 ">
+                    <h2 class="text-white">Canada</h2>
+                    <h3>Explore Exotic Beaches</h3>
+                    <p>Explore the stunning landscapes, snowy peaks, and vibrant cities of Canada — where adventure meets serenity.</p>
+                    <button class="btn btn-info" data-toggle="modal" data-target="#bookNowModal">Book Now</button>
+                </div>
+            </div>
+
+            <div class="carousel-item ">
+                <img src="https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z29hfGVufDB8fDB8fHww" alt="goa" class="w-100">
+                <div class="carousel-caption bg-opacity-50 ">
+                    <h2 class="text-white">Goa</h2>
+                    <h3>Discover the Magic of Goa</h3>
+                    <p>Golden beaches, vibrant nightlife, and endless fun — welcome to Goa!</p>
+                    <button class="btn btn-info" data-toggle="modal" data-target="#bookNowModal">Book Now</button>
+                </div>
+            </div>
+
+            <div class="carousel-item ">
+                <img src="https://www.nivabupa.com/uploads/travel_insurance_uk_fb849a4709.jpg" alt="uk" class="w-100">
+                <div class="carousel-caption bg-opacity-50">
+                    <h2 class="text-white">United Kingdom</h2>
+                    <h3>UK Adventures Await</h3>
+                    <p>Step into history and modern charm — from London’s iconic sights to the serene countryside of the UK.</p>
+                    <button class="btn btn-info" data-toggle="modal" data-target="#bookNowModal">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <a class="carousel-control-prev" href="#travelCarousel" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#travelCarousel" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+    </div>
+
+    <div class="modal fade" id="bookNowModal" >
+        <div class="modal-dialog modal-dialog-centered" >
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="bookNowLabel">Booking</h5>
+                    <button type="button" class="close text-white" data-dismiss="modal">&times;</button>
+                </div>
+                    <div class="modal-body">
+                        <p>Contact us at <strong>travelall@gmail.com</strong> or call <strong>1800-555-000</strong>.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success">Booking</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="bookNowModal" >
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="bookNowLabel">Booking</h5>
+                    <button type="button" class="close text-white" data-dismiss="modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p>Contact us at <strong>travelall@gmail.com</strong> or call <strong>1800-555-000</strong>.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success">Booking</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div> 
+    
+    
+    <button type="button" class="btn btn-primary" data-toggle="tooltip" data-placement="right" title="Click 'Book Now' to view booking details">
+        
+      </button>
+      
+<script>
+      $(document).ready(function(){
+        $('[data-toggle="tooltip"]').tooltip();
+      });
+      </script>
+</body>
+</html>
